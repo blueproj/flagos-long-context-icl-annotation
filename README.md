@@ -1,6 +1,8 @@
 # FlagOS Long-Context ICL Annotation — 1st Place Solution
 
-> **FlagOS Open Computing Global Challenge — Track 3: Long-Context LLM Automatic Data Annotation**
+[中文版](README_zh.md) | English
+
+> **[FlagOS Open Computing Global Challenge](https://flagos.io/RaceDetail?id=296fmsd8&lang=cn) — Track 3: Long-Context LLM Automatic Data Annotation**
 >
 > 🏆 **1st Place** · Leaderboard Score: **87.24** · Prize: ¥30,000
 
@@ -10,7 +12,7 @@ This repository contains the complete winning solution for the FlagOS Open Compu
 
 | | |
 |---|---|
-| **Competition** | FlagOS 开放计算全球挑战赛 — 赛道三 |
+| **Competition** | [FlagOS 开放计算全球挑战赛 — 赛道三](https://flagos.io/RaceDetail?id=296fmsd8&lang=cn) |
 | **Task** | Long-context LLM automatic data annotation via In-context Learning (ICL) |
 | **Organizer** | FlagOS Community & BAAI (北京智源人工智能研究院) |
 | **Period** | Mar – May 2026 |
