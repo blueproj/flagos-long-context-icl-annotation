@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Model weights (keep models/README.md only)
+models/Qwen/
+
+# Logs
+logs/
+*.log
+
+# FlagScale / vLLM outputs
+outputs/hydra/
+outputs/qwen3_4b/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
