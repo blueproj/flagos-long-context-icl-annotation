@@ -156,17 +156,6 @@ See [REPRODUCTION.md](REPRODUCTION.md) for the full step-by-step guide.
 - 📋 [Reproduction Guide](REPRODUCTION.md) — Step-by-step reproduction instructions
 - 📋 [复现指南 (中文)](REPRODUCTION_zh.md) — 中文复现步骤
 
-## Score Progression
-
-| Submission | Score | Key Improvement |
-|-----------|-------|-----------------|
-| Initial | 38.84 | Baseline single-round inference |
-| + CoT + thinking (tasks 1,3,4,5) | 59.49 | Programmatic CoT injection + Qwen3 thinking mode |
-| + voting (task 6) | 64.44 | Multi-round self-consistency voting |
-| + task-specific optimization (2,7,8) | 65.48 | BM25 selectors + verifier + 6-stage pipeline |
-| + task 4 refinement | 68.11 | Space-tolerant CoT + post-processing |
-| Final COM submission | **87.24** | Unified architecture + orthogonal voting + AST safety |
-
 ## License
 
 This project is submitted as part of the FlagOS Open Computing Global Challenge. The competition datasets in `data/` are provided by the organizers and subject to their respective licenses.
